@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "741983243592",
+    "project_id": "bhb-music-stage",
+    "storage_bucket": "bhb-music-stage.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741983243592:android:98b32c5afa1a8eb469f77d",
+        "android_client_info": {
+          "package_name": "com.example.bhbsongport"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTSOOn2_wJUOhb-vnKfj4BGmGxq9DdiiQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
